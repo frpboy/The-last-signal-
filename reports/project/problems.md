@@ -1,6 +1,6 @@
 # Documentation Problems
 
-Generated: 2026-12-03 11:36:11
+Generated: 2026-12-03 11:39:47
 
 ## Summary
 
@@ -19246,7 +19246,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:5).
+- **Message :** server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:6).
 
 ---
 
@@ -19260,12 +19260,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:33 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:38 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 ---
 
