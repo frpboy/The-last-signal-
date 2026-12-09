@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-09T02:38:37.559967",
+    "generated": "2026-12-09T02:42:59.081400",
     "score": 64,
     "status": "Bon",
     "scores": {
@@ -8966,7 +8966,7 @@
                 {
                     "file": "server_rust/vendor/serde/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:101 saut de niveau H2 → H4.",
+                    "message": "server_rust/vendor/serde/README.md:99 saut de niveau H2 → H4.",
                     "module": "titles"
                 },
                 {
@@ -9290,7 +9290,7 @@
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:101 saut de niveau H2 → H4.",
+                    "message": "server_rust/vendor/serde_derive/README.md:99 saut de niveau H2 → H4.",
                     "module": "titles"
                 },
                 {
@@ -12140,25 +12140,25 @@
                 {
                     "file": "server_rust/vendor/serde/README.md",
                     "severity": "warning",
+                    "message": "server_rust/vendor/serde/README.md:35 titre sans ligne vide avant.",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde/README.md",
+                    "severity": "warning",
+                    "message": "server_rust/vendor/serde/README.md:36 titre sans ligne vide avant.",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde/README.md",
+                    "severity": "warning",
                     "message": "server_rust/vendor/serde/README.md:37 titre sans ligne vide avant.",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:38 titre sans ligne vide avant.",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:39 titre sans ligne vide avant.",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:43 titre sans ligne vide avant.",
+                    "message": "server_rust/vendor/serde/README.md:41 titre sans ligne vide avant.",
                     "module": "titles"
                 },
                 {
@@ -12692,25 +12692,25 @@
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
+                    "message": "server_rust/vendor/serde_derive/README.md:35 titre sans ligne vide avant.",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde_derive/README.md",
+                    "severity": "warning",
+                    "message": "server_rust/vendor/serde_derive/README.md:36 titre sans ligne vide avant.",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde_derive/README.md",
+                    "severity": "warning",
                     "message": "server_rust/vendor/serde_derive/README.md:37 titre sans ligne vide avant.",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:38 titre sans ligne vide avant.",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde_derive/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:39 titre sans ligne vide avant.",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde_derive/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:43 titre sans ligne vide avant.",
+                    "message": "server_rust/vendor/serde_derive/README.md:41 titre sans ligne vide avant.",
                     "module": "titles"
                 },
                 {
@@ -16916,7 +16916,7 @@
                 {
                     "file": "server_rust/vendor/serde/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:1 titre très long (131 caractères).",
+                    "message": "server_rust/vendor/serde/README.md:1 titre très long (91 caractères).",
                     "module": "titles"
                 },
                 {
@@ -17000,7 +17000,7 @@
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:1 titre très long (131 caractères).",
+                    "message": "server_rust/vendor/serde_derive/README.md:1 titre très long (91 caractères).",
                     "module": "titles"
                 },
                 {
@@ -24086,25 +24086,25 @@
                 {
                     "file": "server_rust/vendor/serde/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
+                    "message": "server_rust/vendor/serde/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).",
+                    "message": "server_rust/vendor/serde/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).",
+                    "message": "server_rust/vendor/serde/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).",
+                    "message": "server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).",
                     "module": "titles"
                 },
                 {
@@ -27020,7 +27020,19 @@
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).",
+                    "message": "server_rust/vendor/serde_derive/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde_derive/README.md",
+                    "severity": "warning",
+                    "message": "server_rust/vendor/serde_derive/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:34).",
+                    "module": "titles"
+                },
+                {
+                    "file": "server_rust/vendor/serde_derive/README.md",
+                    "severity": "warning",
+                    "message": "server_rust/vendor/serde_derive/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:35).",
                     "module": "titles"
                 },
                 {
@@ -27038,61 +27050,49 @@
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:38).",
+                    "message": "server_rust/vendor/serde_derive/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:40).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:39).",
+                    "message": "server_rust/vendor/serde_derive/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:41).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:42 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:42).",
+                    "message": "server_rust/vendor/serde_derive/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:43).",
+                    "message": "server_rust/vendor/serde_derive/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde_derive/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).",
-                    "module": "titles"
-                },
-                {
-                    "file": "server_rust/vendor/serde_derive/README.md",
-                    "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
+                    "message": "server_rust/vendor/serde_derive/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).",
+                    "message": "server_rust/vendor/serde_derive/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).",
+                    "message": "server_rust/vendor/serde_derive/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).",
                     "module": "titles"
                 },
                 {
                     "file": "server_rust/vendor/serde_derive/crates-io.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).",
+                    "message": "server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).",
                     "module": "titles"
                 },
                 {
@@ -29066,7 +29066,7 @@
                 {
                     "file": "server_rust/vendor/serde_json/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/serde_json/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).",
+                    "message": "server_rust/vendor/serde_json/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).",
                     "module": "titles"
                 },
                 {
@@ -34112,7 +34112,7 @@
                 {
                     "file": "server_rust/vendor/tokio/README.md",
                     "severity": "warning",
-                    "message": "server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).",
+                    "message": "server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).",
                     "module": "titles"
                 },
                 {
