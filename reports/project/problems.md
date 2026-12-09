@@ -1,6 +1,6 @@
 # Documentation Problems
 
-Generated: 2026-12-09 02:38:38
+Generated: 2026-12-09 02:43:00
 
 ## Summary
 
@@ -36722,7 +36722,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:101 saut de niveau H2 → H4.
+- **Message :** server_rust/vendor/serde/README.md:99 saut de niveau H2 → H4.
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:35 titre sans ligne vide avant.
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:36 titre sans ligne vide avant.
 
 ## Warning
 
@@ -36732,27 +36742,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:38 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde/README.md:41 titre sans ligne vide avant.
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:39 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde/README.md:1 titre très long (91 caractères).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:43 titre sans ligne vide avant.
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:1 titre très long (131 caractères).
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/serde/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 ---
 
@@ -36766,17 +36766,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).
+- **Message :** server_rust/vendor/serde/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).
+- **Message :** server_rust/vendor/serde/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).
+- **Message :** server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
 
 ---
 
@@ -36804,7 +36804,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:101 saut de niveau H2 → H4.
+- **Message :** server_rust/vendor/serde_derive/README.md:99 saut de niveau H2 → H4.
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:35 titre sans ligne vide avant.
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:36 titre sans ligne vide avant.
 
 ## Warning
 
@@ -36814,22 +36824,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:38 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde_derive/README.md:41 titre sans ligne vide avant.
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:39 titre sans ligne vide avant.
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:43 titre sans ligne vide avant.
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:1 titre très long (131 caractères).
+- **Message :** server_rust/vendor/serde_derive/README.md:1 titre très long (91 caractères).
 
 ## Warning
 
@@ -36839,7 +36839,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).
+- **Message :** server_rust/vendor/serde_derive/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:34).
+
+## Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:35).
 
 ## Warning
 
@@ -36854,37 +36864,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:38).
+- **Message :** server_rust/vendor/serde_derive/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:40).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:39).
+- **Message :** server_rust/vendor/serde_derive/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:41).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:42 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:42).
+- **Message :** server_rust/vendor/serde_derive/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:43).
+- **Message :** server_rust/vendor/serde_derive/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).
-
-## Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/serde_derive/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 ---
 
@@ -36898,17 +36898,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:25).
+- **Message :** server_rust/vendor/serde_derive/crates-io.md:16 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:23).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:53).
+- **Message :** server_rust/vendor/serde_derive/crates-io.md:21 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:51).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).
+- **Message :** server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
 
 ---
 
@@ -36946,7 +36946,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_json/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).
+- **Message :** server_rust/vendor/serde_json/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
 
 ## Warning
 
@@ -42203,7 +42203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:76).
+- **Message :** server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
 
 ## Warning
 
