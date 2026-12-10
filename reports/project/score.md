@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-10 06:54:58
+**Date :** 2026-12-10 06:59:03
 
 # 64/100
 
@@ -28673,91 +28673,85 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:21 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:33 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:44 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:39 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:45 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:51 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:58 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:74 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:64 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:70 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:87 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:76 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:93 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:82 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:99 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:88 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:105 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:94 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:100 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:117 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:108 titre sans ligne vide avant.
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:121 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:123 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -28769,13 +28763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:141 titre sans ligne vide avant.
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:148 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -28787,7 +28775,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:165 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -28805,7 +28793,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:186 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:188 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:200 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:209 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -28817,133 +28823,121 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:9 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:21 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:44 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:51 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:64 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:74 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:70 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:76 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:82 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:93 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:94 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:105 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:100 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:117 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:123 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
@@ -28955,13 +28949,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:165 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
@@ -28979,13 +28973,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:186 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:188 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:209 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -29011,13 +29029,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:138 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/cpufeatures/README.md:255 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:147 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/cpufeatures/README.md:264 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
 
 - **module :** titles
 
@@ -35563,25 +35581,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:15 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:19 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:21 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:25 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:27 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:31 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:33 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:37 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35593,7 +35611,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:51 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:53 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35605,7 +35623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:67 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:71 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35617,7 +35635,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:85 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:87 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35629,37 +35647,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:101 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:105 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:113 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:111 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:119 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:123 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:125 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:135 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:146 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:150 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35671,19 +35689,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:162 titre sans ligne vide avant.
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:168 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:166 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
 - **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:172 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:182 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -35701,31 +35725,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:15 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:21 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:19 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:27 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:25 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:33 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:31 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:37 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -35737,7 +35761,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:51 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:53 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -35749,7 +35779,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:67 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:71 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -35761,13 +35791,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:85 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -35779,73 +35803,73 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:101 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:105 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:113 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:111 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:114 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:125 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:123 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:135 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:150 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:166 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -35857,13 +35881,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:195 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:182 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
