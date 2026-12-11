@@ -1,6 +1,6 @@
 # Documentation Problems
 
-Generated: 2026-12-11 00:17:28
+Generated: 2026-12-11 00:21:38
 
 ## Summary
 
@@ -23697,17 +23697,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/chrono/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
+- **Message :** server_rust/vendor/chrono/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
 
 ## Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/chrono/README.md:92 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 ---
 
