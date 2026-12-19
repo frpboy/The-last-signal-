@@ -26246,7 +26246,7 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
@@ -26264,13 +26264,13 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
@@ -26282,169 +26282,169 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:54 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:61 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:66 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:72 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:76 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:84 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:94 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:106 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:117 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:124 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:137 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:143 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:149 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:156 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:155 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:161 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:167 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:178 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:174 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:186 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:180 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:198 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:196 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:207 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:204 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:218 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:216 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:225 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -26456,127 +26456,127 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:234 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:236 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:244 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:248 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:256 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:258 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:262 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:267 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:274 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:281 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:281 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:287 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:285 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:295 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:306 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:299 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:312 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:305 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:316 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:313 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:327 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:339 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:330 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:354 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:345 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:361 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:357 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:367 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:372 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -26588,7 +26588,7 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:386 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:385 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -26606,169 +26606,175 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:404 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:419 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:428 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:427 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:435 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:433 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:449 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:437 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:456 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:446 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:453 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:472 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:467 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:479 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:474 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:487 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:498 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:490 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:503 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:497 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:505 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:515 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:516 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:532 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:521 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:542 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:533 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:549 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:558 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:564 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:560 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:567 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:578 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:576 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:593 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:582 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:599 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:590 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:607 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:596 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:622 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:611 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:629 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:617 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -26780,91 +26786,85 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:652 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:647 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:662 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:670 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:672 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:680 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:684 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:686 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:695 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:690 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:706 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:702 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:712 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:713 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:718 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:724 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:728 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:730 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:734 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:736 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:745 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:746 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:751 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
-        "module": "titles"
-    },
-    {
-        "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
-        "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:757 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:752 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -26876,13 +26876,31 @@
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:775 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:775 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:781 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl-sys/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl-sys/CHANGELOG.md:793 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -35642,55 +35660,61 @@
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:16 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:13 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:36 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:35 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:61 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
@@ -35702,355 +35726,349 @@
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:100 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:106 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:119 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:127 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:125 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:146 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:143 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:173 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:174 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:182 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:184 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:193 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:190 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:199 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:203 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:209 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:210 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:219 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:218 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:224 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:243 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:248 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:257 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:266 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:265 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:276 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:280 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:284 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:292 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:299 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:295 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:314 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:309 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:324 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:336 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:343 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:344 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:347 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:352 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:353 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:363 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:362 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:371 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:379 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:381 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:392 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:394 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:398 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:402 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:411 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:413 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:421 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:425 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:430 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:431 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:437 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:435 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:444 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:452 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:454 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
-        "module": "titles"
-    },
-    {
-        "file": "server_rust/vendor/openssl/CHANGELOG.md",
-        "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
@@ -36062,25 +36080,31 @@
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:491 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:500 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:490 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:508 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:510 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
@@ -36092,469 +36116,481 @@
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:530 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:527 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:538 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:540 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:555 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:559 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:560 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:569 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:575 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:579 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:585 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:594 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:593 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:600 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:604 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:606 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:612 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:613 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:621 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:626 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:632 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:641 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:644 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:645 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:655 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:662 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:663 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:678 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:681 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:686 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:697 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:705 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:706 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:715 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:726 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:725 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:738 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:739 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:745 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:751 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:754 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:755 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:758 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:762 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:770 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:766 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:774 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:780 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:781 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:784 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:785 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:790 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:799 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:796 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:803 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:800 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:809 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:807 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:816 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:819 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:828 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:826 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:834 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:835 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:846 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:847 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:854 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:853 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:860 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:865 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:864 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:873 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:868 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:879 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:874 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:883 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:878 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:893 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:891 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:897 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:899 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:906 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:908 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:910 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:915 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:918 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:922 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:927 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:934 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:938 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:941 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:946 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:954 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:957 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:966 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:963 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:979 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:973 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:985 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1013 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1017 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1017 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1028 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1036 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1038 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1047 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1058 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1057 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1064 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1070 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1070 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1077 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1078 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1084 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1089 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1088 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1103 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1107 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/openssl/CHANGELOG.md",
         "severity": "warning",
-        "message": "server_rust/vendor/openssl/CHANGELOG.md:1141 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:454).",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).",
+        "module": "titles"
+    },
+    {
+        "file": "server_rust/vendor/openssl/CHANGELOG.md",
+        "severity": "warning",
+        "message": "server_rust/vendor/openssl/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:454).",
         "module": "titles"
     },
     {
