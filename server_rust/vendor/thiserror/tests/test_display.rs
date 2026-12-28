@@ -1,5 +1,6 @@
 #![allow(
     clippy::elidable_lifetime_names,
+    clippy::items_after_statements,
     clippy::needless_lifetimes,
     clippy::needless_raw_string_hashes,
     clippy::trivially_copy_pass_by_ref,
@@ -489,4 +490,32 @@ fn test_fmt_path_inherited() {
     assert("0o777", Error::I32 { n: 0o777 });
     assert("777", Error::I64(0o777));
     assert("...false", Error::Other(false));
+}
+
+#[test]
+fn test_closing_brace_fill() {
+    // '}' is a fill character when immediately followed by an alignment sigil.
+    // The implied bound must have taken into account the real format type '?'.
+    #[derive(Debug)]
+    struct OnlyDebug;
+
+    #[derive(Error, Debug)]
+    #[error("{0:}<12?}")]
+    struct FillBraceError<T>(T);
+
+    assert("OnlyDebug", FillBraceError(OnlyDebug));
+
+    #[derive(Error, Debug)]
+    #[error("{value:}^8x}")]
+    struct OtherFill {
+        value: u8,
+    }
+
+    assert("}}}ff}}}", OtherFill { value: 0xff });
+
+    #[derive(Error, Debug)]
+    #[error("{{escaped}} {0}")]
+    struct Escaped(u8);
+
+    assert("{escaped} 1", Escaped(1));
 }
