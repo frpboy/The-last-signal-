@@ -1313,7 +1313,7 @@ pub(crate) mod parsing {
     use crate::verbatim;
     use alloc::boxed::Box;
     use alloc::format;
-    use alloc::string::ToString;
+    use alloc::string::ToString as _;
     use alloc::vec::Vec;
     use core::mem;
     #[cfg(feature = "full")]
@@ -1419,7 +1419,7 @@ pub(crate) mod parsing {
         allow_struct: AllowStruct,
         base: Precedence,
     ) -> Result<Expr> {
-        loop {
+        while !input.is_empty() && !input.peek(Token![,]) && !input.peek(Token![;]) {
             let ahead = input.fork();
             if let Expr::Range(_) = lhs {
                 // A range cannot be the left-hand side of another binary operator.
@@ -1497,7 +1497,7 @@ pub(crate) mod parsing {
 
     #[cfg(not(feature = "full"))]
     fn parse_expr(input: ParseStream, mut lhs: Expr, base: Precedence) -> Result<Expr> {
-        loop {
+        while !input.is_empty() && !input.peek(Token![,]) && !input.peek(Token![;]) {
             let ahead = input.fork();
             if let Ok(op) = ahead.parse::<BinOp>() {
                 let precedence = Precedence::of_binop(&op);
@@ -1576,7 +1576,9 @@ pub(crate) mod parsing {
     }
 
     fn peek_precedence(input: ParseStream) -> Precedence {
-        if let Ok(op) = input.fork().parse() {
+        if input.is_empty() || input.peek(Token![,]) || input.peek(Token![;]) {
+            Precedence::MIN
+        } else if let Ok(op) = input.fork().parse() {
             Precedence::of_binop(&op)
         } else if input.peek(Token![=]) && !input.peek(Token![=>]) {
             Precedence::Assign
@@ -3008,7 +3010,8 @@ pub(crate) mod parsing {
                 || input.peek(Token![&=])
                 || input.peek(Token![|=])
                 || input.peek(Token![<<=])
-                || input.peek(Token![as]))
+                || input.peek(Token![as])
+                || input.peek(Token![else]))
         {
             Ok(None)
         } else {
@@ -4041,6 +4044,11 @@ pub(crate) mod printing {
             path::printing::print_qpath(tokens, &self.qself, &self.path, PathStyle::Expr);
             self.brace_token.surround(tokens, |tokens| {
                 self.fields.to_tokens(tokens);
+                if !self.fields.empty_or_trailing()
+                    && (self.dot2_token.is_some() || self.rest.is_some())
+                {
+                    <Token![,]>::default().to_tokens(tokens);
+                }
                 if let Some(dot2_token) = &self.dot2_token {
                     dot2_token.to_tokens(tokens);
                 } else if self.rest.is_some() {
