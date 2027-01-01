@@ -179,10 +179,10 @@ jobs:
              git remote set-url origin \
              git@github.com:The-last-signal-project/The-last-signal-.git
              git remote -v
-             # The upstream repo is public, so LFS reads need no credential.
-             # The checkout token is scoped to this fork, and the upstream LFS
-             # endpoint rejects it with "Bad credentials". Drop it here.
-             git config --local --unset-all "http.https://github.com/.extraheader" || true
+             # The upstream repo is public, so LFS reads need no credential. The
+             # checkout token is scoped to this fork and the upstream LFS endpoint
+             # rejects it with "Bad credentials", so drop the credential include.
+             git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
              git add vendor Cargo.lock  .cargo/config.toml
              git stash --staged
              git fetch origin main
@@ -1319,8 +1319,8 @@ jobs:
           export GH_TOKEN="${{ github.token }}"
 
 
-          # Upstream LFS reads are anonymous: the checkout token is fork-scoped.
-          git config --local --unset-all "http.https://github.com/.extraheader" || true
+          # Upstream LFS reads are anonymous: drop the checkout credential include.
+          git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
           git fetch origin
           
 
@@ -1429,8 +1429,8 @@ jobs:
             echo "Tentative $i/3"
 
 
-            # Upstream LFS reads are anonymous: the checkout token is fork-scoped.
-            git config --local --unset-all "http.https://github.com/.extraheader" || true
+            # Upstream LFS reads are anonymous: drop the checkout credential include.
+            git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
             git fetch origin
             
 
