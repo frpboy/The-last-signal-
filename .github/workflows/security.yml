@@ -182,7 +182,7 @@ jobs:
              # The upstream repo is public, so LFS reads need no credential. The
              # checkout token is scoped to this fork and the upstream LFS endpoint
              # rejects it with "Bad credentials", so drop the credential include.
-             git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
+             git config --local --remove-section 'http "https://github.com/"' 2>/dev/null || true; git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done; git config --local credential.helper ''; git config --list --show-origin | grep -i extraheader | sed 's/=.*/=<redacted>/' || true
              git add vendor Cargo.lock  .cargo/config.toml
              git stash --staged
              git fetch origin main
@@ -1320,7 +1320,7 @@ jobs:
 
 
           # Upstream LFS reads are anonymous: drop the checkout credential include.
-          git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
+          git config --local --remove-section 'http "https://github.com/"' 2>/dev/null || true; git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done; git config --local credential.helper ''; git config --list --show-origin | grep -i extraheader | sed 's/=.*/=<redacted>/' || true
           git fetch origin
           
 
@@ -1430,7 +1430,7 @@ jobs:
 
 
             # Upstream LFS reads are anonymous: drop the checkout credential include.
-            git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done
+            git config --local --remove-section 'http "https://github.com/"' 2>/dev/null || true; git config --local --get-regexp '^includeIf\.gitdir:' | awk '{print $1}' | while read -r k; do git config --local --unset-all "$k" || true; done; git config --local credential.helper ''; git config --list --show-origin | grep -i extraheader | sed 's/=.*/=<redacted>/' || true
             git fetch origin
             
 
